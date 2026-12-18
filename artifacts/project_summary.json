@@ -1,0 +1,21 @@
+{
+  "random_agent_mean": 20.3,
+  "main_training_episodes": 500,
+  "main_final_evaluation_mean_20_episodes": 500.0,
+  "main_robust_eval_mean_50_episodes": 500.0,
+  "main_best_validation_mean": 500.0,
+  "main_convergence_episode": 363,
+  "best_hyperparameter_configuration": {
+    "learning_rate": 0.01,
+    "hidden_dim": 256,
+    "buffer_size": 50000,
+    "final_eval_mean_20_episodes": 500.0,
+    "final_train_mean_last20": 34.6
+  },
+  "best_architecture": {
+    "architecture": "Wide",
+    "parameters": 3586,
+    "final_eval_mean_20_episodes": 175.6,
+    "best_validation_mean_reference_only": 305.1
+  }
+}

@@ -1,0 +1,4 @@
+architecture,parameters,final_eval_mean_20_episodes,convergence_episode,best_validation_mean_reference_only,final_train_mean_last20
+Wide,3586,175.6,,305.1,108.6
+Shallow,17410,110.0,,191.8,81.05
+Deep,42562,108.85,,199.2,64.25
